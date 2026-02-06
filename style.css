@@ -1,0 +1,25 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  color: white;
+  text-align: center;
+}
+
+h1 {
+  padding: 15px;
+}
+
+.card {
+  background: rgba(0,0,0,0.35);
+  padding: 15px;
+  border-radius: 15px;
+  width: 300px;
+  margin: 10px auto;
+}
+
+#map {
+  height: 65vh;
+  margin: 15px;
+  border-radius: 20px;
+}

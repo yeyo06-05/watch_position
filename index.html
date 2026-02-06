@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Mi ubicación con mapa</title>
+
+  <!-- Leaflet CSS -->
+  <link
+    rel="stylesheet"
+    href="https://unpkg.com/leaflet/dist/leaflet.css"
+  />
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>📍 Mi ubicación en tiempo real</h1>
+
+<div class="card">
+  <p><strong>Latitud:</strong> <span id="lat">--</span></p>
+  <p><strong>Longitud:</strong> <span id="lng">--</span></p>
+  <p><strong>Precisión:</strong> <span id="acc">--</span> m</p>
+</div>
+
+<div id="map"></div>
+
+<!-- Leaflet JS -->
+<script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+<script src="app.js"></script>
+
+</body>
+</html>
